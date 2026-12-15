@@ -1,164 +1,165 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Alvin's BS Information Technology student portfolio">
-  <title>VIN. | Alvin's Portfolio</title>
-  <style>
-    :root { --navy:#0f172a; --blue:#1d4ed8; --sky:#38bdf8; --text:#e5eefc; --muted:#a9bad3; }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { margin:0; font-family:Inter,Segoe UI,Arial,sans-serif; background:linear-gradient(180deg,#071225,#0f172a 48%,#101d35); color:var(--text); line-height:1.65; }
-    a { color:#7dd3fc; text-decoration:none; }
-    a:hover { color:white; text-decoration:underline; }
-    .hero { min-height:340px; display:grid; place-items:center; text-align:center; padding:55px 20px; background:radial-gradient(ellipse at 50% 0%,#2563eb 0%,#172554 45%,#0f172a 78%); border-bottom:1px solid #263b61; }
-    .hero h1 { font-size:clamp(3rem,9vw,5.5rem); line-height:1; margin:0 0 15px; letter-spacing:.06em; }
-    .hero .tag { color:#bfdbfe; letter-spacing:.18em; font-size:.9rem; }
-    .hero p { margin:16px 0 0; color:#dbeafe; }
-    nav { position:sticky; top:0; z-index:5; display:flex; justify-content:center; flex-wrap:wrap; gap:10px 24px; padding:14px; background:rgba(7,18,37,.92); backdrop-filter:blur(12px); border-bottom:1px solid #263b61; }
-    nav a { font-size:.82rem; font-weight:700; letter-spacing:.08em; }
-    main { width:min(1050px,92%); margin:0 auto; }
-    section { padding:65px 0 25px; scroll-margin-top:70px; }
-    .section-title { color:#93c5fd; font-size:.85rem; letter-spacing:.2em; text-transform:uppercase; margin:0 0 22px; }
-    .intro { display:grid; grid-template-columns:230px 1fr; align-items:center; gap:32px; }
-    .profile { width:100%; aspect-ratio:1; object-fit:cover; border-radius:24px; border:2px solid #3b82f6; background:#172554; }
-    h2 { font-size:2rem; margin:0 0 8px; }
-    h3 { margin:0 0 10px; color:#bfdbfe; }
-    .muted { color:var(--muted); }
-    .chips { display:flex; flex-wrap:wrap; gap:9px; margin-top:18px; }
-    .chip { border:1px solid #31517e; border-radius:999px; padding:5px 12px; color:#bfdbfe; font-size:.85rem; }
-    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
-    .card { background:linear-gradient(145deg,rgba(30,58,138,.22),rgba(15,23,42,.88)); border:1px solid #29466f; border-radius:18px; padding:22px; box-shadow:0 14px 35px rgba(0,0,0,.18); }
-    .hobby-img { width:100%; height:210px; object-fit:cover; border-radius:12px; margin:8px 0 12px; background:#172554; border:1px solid #31517e; }
-    .lab-card { display:flex; flex-direction:column; gap:12px; }
-    .pdf-link { display:inline-block; align-self:flex-start; background:#1d4ed8; color:white; font-weight:700; padding:9px 14px; border-radius:9px; }
-    .pdf-link:hover { background:#2563eb; text-decoration:none; }
-    footer { text-align:center; padding:55px 20px 35px; color:#bfdbfe; margin-top:50px; background:linear-gradient(0deg,#1d4ed8 0%,transparent 100%); }
-    .wave { color:#7dd3fc; font-size:2rem; }
-    @media (max-width:680px) { .intro { grid-template-columns:1fr; } .profile { width:190px; } .grid { grid-template-columns:1fr; } nav { gap:8px 14px; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alvin | Basta Manyaman Portfolio</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+:root { --g:#39ff14; --g2:#1db000; --gd:#0a5c00; }
+body { background:#050805; color:#fff; font-family:Arial,sans-serif; overflow-x:hidden; }
+
+/* GREEN ENERGY GLOW BACKGROUND */
+body::before { content:""; position:fixed; width:600px; height:600px; background:var(--g2); filter:blur(200px); opacity:.22; top:5%; left:-200px; z-index:-1; animation:breathe 6s ease-in-out infinite; }
+body::after { content:""; position:fixed; width:500px; height:500px; background:var(--gd); filter:blur(200px); opacity:.25; bottom:0; right:-200px; z-index:-1; animation:breathe 8s ease-in-out infinite reverse; }
+h1,h2,h3,.logo { font-family:Impact,"Arial Black",sans-serif; }
+
+/* NAV */
+nav { display:flex; justify-content:space-between; align-items:center; padding:22px 8%; background:#030603; border-bottom:1px solid var(--gd); box-shadow:0 5px 30px rgba(57,255,20,.25); position:sticky; top:0; z-index:10; }
+.logo { color:var(--g); font-size:26px; letter-spacing:3px; animation:flicker 5s infinite; }
+nav a { color:#fff; text-decoration:none; margin-left:25px; font-size:.9rem; letter-spacing:.08em; transition:.3s; }
+nav a:hover { color:var(--g); text-shadow:0 0 12px var(--g); }
+
+/* HOME */
+.home { min-height:90vh; display:flex; align-items:center; justify-content:space-between; padding:60px 10%; gap:40px; }
+.home-text { max-width:600px; animation:appear 1.8s ease; }
+.home-text h1 { font-size:52px; margin-bottom:15px; letter-spacing:2px; text-shadow:0 0 25px rgba(57,255,20,.6); }
+.home-text h1 span { color:var(--g); display:inline-block; animation:flicker 4s infinite; }
+.quote { color:#e0ffe0; font-style:italic; font-size:20px; border-left:3px solid var(--g2); padding-left:18px; margin-bottom:20px; }
+.home-text p { color:#9fb59a; line-height:1.8; margin-bottom:10px; }
+.btn { display:inline-block; margin-top:25px; padding:13px 30px; background:var(--g2); color:#021000; font-weight:700; text-decoration:none; border-radius:4px; transition:.3s; animation:pulse 2.5s infinite; }
+.btn:hover { background:var(--g); transform:scale(1.08); }
+
+/* PROFILE + OMNITRIX DIAL */
+.profile { width:350px; height:430px; min-width:350px; border:3px solid var(--g2); box-shadow:0 0 25px var(--gd); overflow:hidden; background:#101810; position:relative; flex-shrink:0; border-radius:14px; transition:.4s; animation:glow 4s ease-in-out infinite; }
+.profile:hover { transform:scale(1.04); box-shadow:0 0 50px var(--g); }
+.profile img { object-position:center 35%; position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:contrast(1.1) saturate(.95); }
+.profile::after { content:""; position:absolute; inset:0; background:linear-gradient(to top,rgba(0,90,0,.5),transparent 55%); pointer-events:none; }
+.dial { position:absolute; top:16px; right:16px; width:70px; height:70px; z-index:2; border-radius:50%; background:#000; border:3px solid var(--g2); box-shadow:0 0 16px var(--g); animation:spin 12s linear infinite; }
+.dial svg { width:100%; height:100%; display:block; }
+
+/* SLIME DRIP DIVIDER */
+.drip { height:50px; background:radial-gradient(ellipse 30px 40px at 30px 0,var(--g2) 70%,transparent 72%) repeat-x; background-size:60px 50px; filter:drop-shadow(0 0 8px var(--g2)); }
+
+/* SECTIONS */
+section { padding:80px 10%; text-align:center; }
+section h2 { font-size:38px; margin-bottom:30px; color:var(--g); letter-spacing:4px; text-shadow:0 0 18px rgba(57,255,20,.5); }
+section > p { color:#9fb59a; line-height:1.8; max-width:700px; margin:0 auto; }
+.about { background:#0a100a; }
+.chips { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:28px; }
+.chip { border:1px solid var(--g2); color:#c8ffbf; padding:8px 18px; border-radius:999px; background:rgba(57,255,20,.06); transition:.3s; }
+.chip:hover { background:var(--g2); color:#021000; box-shadow:0 0 16px var(--g); }
+
+/* CARDS */
+.grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; max-width:1000px; margin:0 auto; }
+.card { background:linear-gradient(145deg,rgba(29,176,0,.12),rgba(5,8,5,.95)); border:1px solid var(--gd); border-radius:16px; padding:22px; text-align:left; box-shadow:0 10px 30px rgba(0,0,0,.4); transition:.3s; display:flex; flex-direction:column; gap:10px; }
+.card:hover { transform:translateY(-6px); border-color:var(--g); box-shadow:0 0 28px rgba(57,255,20,.35); }
+.card h3 { color:var(--g); font-size:22px; }
+.card p { color:#9fb59a; line-height:1.6; }
+.card img { width:100%; height:210px; object-fit:cover; border-radius:10px; border:1px solid var(--gd); }
+.pdf-link { align-self:flex-start; background:var(--g2); color:#021000; font-weight:700; padding:9px 16px; border-radius:8px; text-decoration:none; transition:.3s; }
+.pdf-link:hover { background:var(--g); box-shadow:0 0 16px var(--g); }
+.labs { background:#0a100a; }
+
+footer { text-align:center; padding:50px 20px 35px; color:#c8ffbf; background:linear-gradient(0deg,rgba(29,176,0,.4),transparent); }
+footer h3 { font-size:26px; margin-bottom:8px; }
+
+@keyframes breathe { 0%,100%{transform:scale(1);opacity:.2} 50%{transform:scale(1.25);opacity:.32} }
+@keyframes flicker { 0%,100%{opacity:1} 92%{opacity:1} 93%{opacity:.5} 94%{opacity:1} 96%{opacity:.6} }
+@keyframes appear { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:none} }
+@keyframes pulse { 0%,100%{box-shadow:0 0 0 0 rgba(57,255,20,.6)} 50%{box-shadow:0 0 0 14px rgba(57,255,20,0)} }
+@keyframes glow { 0%,100%{box-shadow:0 0 20px var(--gd)} 50%{box-shadow:0 0 45px var(--g2)} }
+@keyframes spin { to{transform:rotate(360deg)} }
+
+@media (max-width:800px) {
+  .home { flex-direction:column-reverse; text-align:center; padding:40px 6%; }
+  .home-text h1 { font-size:46px; }
+  .quote { text-align:left; }
+  .profile { width:280px; min-width:0; height:350px; }
+  .grid { grid-template-columns:1fr; }
+  nav { padding:16px 5%; flex-wrap:wrap; gap:8px; }
+  nav a { margin-left:14px; }
+}
+</style>
 </head>
 <body>
-  <header class="hero">
-    <div>
-      <div class="tag">BSIT STUDENT&nbsp; | &nbsp;ASPIRING DEVELOPER</div>
-      <h1>VIN.</h1>
-      <strong>Basta Kapampangan, Manyaman!</strong>
-      <p><em>Do your best, and God will do the rest.</em></p>
+
+<nav>
+  <div class="logo">VIN.</div>
+  <div>
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#skills">SKILLS</a>
+    <a href="#hobbies">HOBBIES</a>
+    <a href="#labs">LABS</a>
+  </div>
+</nav>
+
+<div class="home" id="home">
+  <div class="home-text">
+    <h1><span>BASTA MANYAMAN,</span> I ALVIN NE YAN!</h1>
+    <p class="quote">Do your best, and God will do the rest.</p>
+    <p>BS Information Technology student at NU Clark and an aspiring developer. Basta Kapampangan, Manyaman!</p>
+    <p>I enjoy learning new skills and turning ideas into something meaningful.</p>
+    <a class="btn" href="#labs">View My Labs</a>
+  </div>
+  <div class="profile">
+    <img src="assets/vin2.jpg" alt="Alvin's profile photo" onerror="this.style.display='none'">
+    <div class="dial">
+      <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#000"/><polygon points="28,24 72,24 54,50 72,76 28,76 46,50" fill="#39ff14"/></svg>
     </div>
-  </header>
+  </div>
+</div>
 
-  <nav>
-    <a href="#about">ABOUT ME</a>
-    <a href="#myself">MYSELF</a>
-    <a href="#midterm">MIDTERM LABS</a>
-    <a href="#final">FINAL LABS</a>
-  </nav>
+<div class="drip"></div>
 
-  <main>
-    <section id="about">
-      <p class="section-title">01 / About Me</p>
-      <div class="intro">
-        <img class="profile" src="assets/vin2.jpg" alt="Alvin's profile photo" onerror="this.style.display='none'">
-        <div>
-          <h2>Hey, I'm Alvin! 👋</h2>
-          <h3>BS Information Technology Student at NU Clark</h3>
-          <p class="muted">I'm a student who enjoys exploring new things, learning different skills, and turning ideas into something meaningful. I believe that every experience is an opportunity to grow and improve.</p>
-          <div class="chips">
-            <span class="chip">Learning</span><span class="chip">Cooking</span><span class="chip">Volleyball</span><span class="chip">Hiking</span><span class="chip">Running</span>
-          </div>
-        </div>
-      </div>
-      <div class="card" style="margin-top:22px">
-        <h3>✦ A little more about me</h3>
-        <ul>
-          <li>I enjoy learning new things and exploring different experiences.</li>
-          <li>I love cooking and trying different cuisines.</li>
-          <li>I enjoy playing volleyball and improving my skills.</li>
-          <li>I like outdoor activities, especially hiking and running.</li>
-          <li>I appreciate good food, good company, and memorable adventures.</li>
-          <li>I believe in enjoying life while continuously growing as a person.</li>
-        </ul>
-      </div>
-    </section>
+<section class="about" id="about">
+  <h2>ABOUT ME</h2>
+  <p>I'm a BSIT student who enjoys exploring new things, learning different skills, and growing with every experience. I love good food, good company, and memorable adventures.</p>
+</section>
 
-    <section id="myself">
-      <p class="section-title">02 / Myself</p>
-      <div class="grid">
-        <article class="card">
-          <h3>🍳 Cooking</h3>
-          <img class="hobby-img" src="assets/vin4.jpg" alt="Cooking" onerror="this.style.display='none'">
-          <p class="muted">I enjoy cooking, experimenting with recipes, and trying different cuisines.</p>
-        </article>
-        <article class="card">
-          <h3>🏐 Volleyball</h3>
-          <img class="hobby-img" src="assets/vin5.jpg" alt="Volleyball" onerror="this.style.display='none'">
-          <p class="muted">I enjoy the competition, teamwork, and constantly improving my volleyball skills.</p>
-        </article>
-        <article class="card">
-          <h3>🏔️ Hiking</h3>
-          <img class="hobby-img" src="assets/vin6.jpg" alt="Hiking" onerror="this.style.display='none'">
-          <p class="muted">Exploring nature, discovering new places, and enjoying the outdoors.</p>
-        </article>
-        <article class="card">
-          <h3>🏃 Running</h3>
-          <img class="hobby-img" src="assets/vin3.jpg" alt="Running" onerror="this.style.display='none'">
-          <p class="muted">Staying active, challenging myself, and getting better every day.</p>
-        </article>
-      </div>
-    </section>
+<section id="skills">
+  <h2>SKILLS</h2>
+  <p>What I'm learning and building so far.</p>
+  <div class="chips">
+    <span class="chip">Java</span><span class="chip">2D &amp; 3D Arrays</span><span class="chip">Methods</span><span class="chip">Recursion</span><span class="chip">Exception Handling</span><span class="chip">HTML &amp; CSS</span>
+  </div>
+</section>
 
-    <section id="midterm">
-      <p class="section-title">03 / Midterm Laboratory</p>
-      <p class="muted">My programming laboratory activities for the midterm term.</p>
-      <div class="grid">
-        <article class="card lab-card">
-          <h3>📌 Lab Task 1</h3>
-          <strong>Using 2 Dimensional Arrays</strong>
-          <p class="muted">A Java program that uses a 2D array to store and manipulate numbers. It calculates row sums, column sums, and diagonal sums using nested loops.</p>
-          <a class="pdf-link" href="Lacandola%20Alvin%20Lance%20M_%20TERM%202%20Prog%20Lab%20Task%201.pdf" target="_blank" rel="noopener">📄 View Lab Task 1 (PDF)</a>
-        </article>
-        <article class="card lab-card">
-          <h3>📌 Lab Task 2</h3>
-          <strong>Using 3 Dimensional Arrays</strong>
-          <p class="muted">A Java program that manages student grades across multiple sections. It uses a 3D array and nested loops to calculate individual student averages and section averages.</p>
-          <a class="pdf-link" href="Lacandola%20Alvin%20Lance%20M_%20TERM%202%20Prog%20Lab%20Task%202.pdf" target="_blank" rel="noopener">📄 View Lab Task 2 (PDF)</a>
-        </article>
-        <article class="card lab-card">
-          <h3>📌 Lab Task 3</h3>
-          <strong>Java Methods</strong>
-          <p class="muted">A Student Grade Management System that uses methods to display student details, compute the average of three subjects, and convert it to a letter or numeric grade with a pass or fail remark.</p>
-          <a class="pdf-link" href="Lacandola_Alvin_LabTask3.pdf" target="_blank" rel="noopener">📄 View Lab Task 3 (PDF)</a>
-        </article>
-        <article class="card lab-card">
-          <h3>📌 Lab Task 4</h3>
-          <strong>Exceptions and Recursion</strong>
-          <p class="muted">A Java program that uses recursion to find the sum of numbers within a range and uses exception handling to catch invalid inputs.</p>
-          <a class="pdf-link" href="Lacandola_Alvin_LabTask4.pdf" target="_blank" rel="noopener">📄 View Lab Task 4 (PDF)</a>
-        </article>
-      </div>
-    </section>
+<section class="about" id="hobbies">
+  <h2>HOBBIES</h2>
+  <div class="grid">
+    <div class="card"><h3>🍳 Cooking</h3><img src="assets/vin4.jpg" alt="Cooking" onerror="this.style.display='none'"><p>Experimenting with recipes and trying different cuisines.</p></div>
+    <div class="card"><h3>🏐 Volleyball</h3><img src="assets/vin5.jpg" alt="Volleyball" onerror="this.style.display='none'"><p>Competition, teamwork, and constantly improving my skills.</p></div>
+    <div class="card"><h3>🏔️ Hiking</h3><img src="assets/vin6.jpg" alt="Hiking" onerror="this.style.display='none'"><p>Exploring nature and discovering new places.</p></div>
+    <div class="card"><h3>🏃 Running</h3><img src="assets/vin3.jpg" alt="Running" onerror="this.style.display='none'"><p>Staying active and getting better every day.</p></div>
+  </div>
+</section>
 
-    <section id="final">
-      <p class="section-title">04 / Final Laboratory</p>
-      <div class="grid">
-        <article class="card">
-          <h3>🚀 Final Lab 1: [Task Title]</h3>
-          <p class="muted">Add a short description of your final project or laboratory task here.</p>
-        </article>
-        <article class="card">
-          <h3>🚀 Final Lab 2: [Task Title]</h3>
-          <p class="muted">Add a short description of your final project or laboratory task here.</p>
-        </article>
-      </div>
-    </section>
-  </main>
+<section class="labs" id="labs">
+  <h2>MIDTERM LABS</h2>
+  <p style="margin-bottom:30px">My laboratory activities during the midterm period.</p>
+  <div class="grid">
+    <div class="card"><h3>Midterm Lab Task 1</h3><p>Using 2 Dimensional Arrays</p><a class="pdf-link" href="assets/midterm-labtask1.pdf" target="_blank">View PDF →</a></div>
+    <div class="card"><h3>Midterm Lab Task 2</h3><p>Using 3 Dimensional Arrays</p><a class="pdf-link" href="assets/midterm-labtask2.pdf" target="_blank">View PDF →</a></div>
+    <div class="card"><h3>Midterm Lab Task 3</h3><p>Java Methods</p><a class="pdf-link" href="assets/midterm-labtask3.pdf" target="_blank">View PDF →</a></div>
+    <div class="card"><h3>Midterm Lab Task 4</h3><p>Exceptions and Recursion</p><a class="pdf-link" href="assets/midterm-labtask4.pdf" target="_blank">View PDF →</a></div>
+  </div>
+</section>
 
-  <footer>
-    <div class="wave">💙</div>
-    <h2>Thanks for visiting my portfolio!</h2>
-    <em>Basta Manyaman, i Alvin ne yan!</em>
-  </footer>
+<section id="final">
+  <h2>FINAL LABS</h2>
+  <div class="grid">
+    <div class="card"><h3>🚀 Final Lab 1: [Task Title]</h3><p>Add a short description of your final laboratory task here.</p></div>
+    <div class="card"><h3>🚀 Final Lab 2: [Task Title]</h3><p>Add a short description of your final laboratory task here.</p></div>
+  </div>
+</section>
+
+<div class="drip" style="transform:scaleY(-1)"></div>
+<footer>
+  <h3>Thanks for visiting my portfolio! 💚</h3>
+  <em>Basta Manyaman, i Alvin ne yan!</em>
+</footer>
+
 </body>
 </html>
